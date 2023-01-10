@@ -27,3 +27,9 @@
     "ServerPhotonMasterAddress": null
 }
 ```
+
+### `!dump` 和注册按钮
+
+需要版本 1.0.2(63) 以上
+
+将会把客户端侦错信息复制到剪切板上。
